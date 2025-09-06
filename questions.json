@@ -1,0 +1,42 @@
+[
+  {
+    "q": "What is the output of 2 + 2?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "22"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which data structure uses LIFO?",
+    "choices": [
+      "Queue",
+      "Stack",
+      "List",
+      "Set"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which keyword defines a function in Python?",
+    "choices": [
+      "func",
+      "def",
+      "lambda",
+      "function"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "What does SQL stand for?",
+    "choices": [
+      "Structured Query Language",
+      "Simple Query Language",
+      "Sequential Query Language",
+      "Stylish Question Language"
+    ],
+    "answer": 0
+  }
+]
